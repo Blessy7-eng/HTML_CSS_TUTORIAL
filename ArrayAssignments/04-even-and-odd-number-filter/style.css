@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif; background-color: #f4f6f9;
+  margin: 0; padding: 40px 16px;
+}
+.container {
+  max-width: 720px; margin: 0 auto; background: #ffffff;
+  padding: 24px; border-radius: 8px; border: 1px solid #e2e8f0;
+}
+h1 { margin-top: 0; font-size: 20px; color: #111827; }
+.add-row { display: flex; gap: 8px; }
+input[type="text"] {
+  flex: 1; padding: 7px 10px; border: 1px solid #cbd5e1;
+  border-radius: 4px; font-size: 14px;
+}
+button {
+  border: none; border-radius: 4px; padding: 7px 12px;
+  font-size: 13px; font-weight: 600; color: #ffffff; cursor: pointer;
+}
+#addBtn { background-color: #1d70f5; }
+.error-msg { color: #dc2626; font-size: 13px; min-height: 20px; margin: 6px 0 8px; }
+.action-row { display: flex; gap: 8px; margin-bottom: 16px; }
+.btn-green { background-color: #16a34a; }
+.btn-amber { background-color: #d97706; }
+.btn-red { background-color: #dc2626; }
+.box { border-radius: 6px; overflow: hidden; border: 1px solid #e5e7eb; margin-bottom: 14px; }
+.box-header { padding: 6px 12px; font-size: 13px; font-weight: 700; color: #ffffff; }
+.box-blue .box-header { background-color: #1d70f5; }
+.box-green .box-header { background-color: #16a34a; }
+.box-amber .box-header { background-color: #f59e0b; }
+.chips { padding: 12px; display: flex; flex-wrap: wrap; gap: 8px; min-height: 44px; background: #ffffff; }
+.chip { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 999px; padding: 3px 10px; font-size: 13px; color: #0f172a; }
+.grid-two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Student Marks Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>2. Student Marks Calculator</h1>
+    <div class="controls">
+      <input type="number" id="markInput" placeholder="Enter a mark" min="0" max="100" />
+      <button id="addMarkBtn" type="button">Add Mark</button>
+      <button id="calculateBtn" type="button">Calculate</button>
+      <button id="resetBtn" type="button">Reset</button>
+    </div>
+    <div class="results" id="results">
+      <p>Total Marks: <span id="totalMarks">-</span></p>
+      <p>Average Marks: <span id="averageMarks">-</span></p>
+      <p>Highest Mark: <span id="highestMark">-</span></p>
+      <p>Lowest Mark: <span id="lowestMark">-</span></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

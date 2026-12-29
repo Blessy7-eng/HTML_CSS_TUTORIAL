@@ -1,0 +1,113 @@
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 900px;
+    margin-top: 35px;
+}
+
+/* Main Heading */
+.heading {
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 20px;
+}
+
+.heading h3 {
+    font-size: 26px;
+    margin: 0;
+}
+
+/* Input Textarea */
+#inputpara {
+    width: 65%;
+    margin: auto;
+    font-size: 16px;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+/* Result Heading */
+.result-heading {
+    background-color: #737d82;
+    color: white;
+    border-radius: 25px;
+    width: 220px;
+    padding: 12px;
+    margin: 15px auto 10px;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Result Output */
+#result {
+    width: 65%;
+    min-height: 45px;
+    margin: auto;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 4px;
+    text-align: center;
+    overflow-wrap: anywhere;
+    font-size: 16px;
+}
+
+/* Assignment Buttons */
+.buttons {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.buttons button {
+    width: 100%;
+    min-height: 45px;
+    padding: 8px;
+    font-size: 14px;
+    background-color: white;
+    color: #333;
+    border: 1px solid #777;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.buttons button:hover {
+    background-color: #212529;
+    color: white;
+}
+
+/* Clear Button */
+.btn-secondary {
+    font-size: 14px;
+    padding: 7px 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+
+    .container {
+        margin-top: 20px;
+    }
+
+    .heading h3 {
+        font-size: 21px;
+    }
+
+    #inputpara,
+    #result {
+        width: 90%;
+    }
+
+    .result-heading {
+        width: 75%;
+    }
+
+    .buttons button {
+        min-height: 45px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,72 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f9fa;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-size: 25px;
+    color: #ffc107 !important;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1400")
+    center/cover;
+
+    color: white;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+/* Product Section */
+.product-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    height: 100%;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.product-card img {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.product-card .card-body {
+    text-align: center;
+}
+
+/* About Section */
+.about {
+    background-color: #e9ecef;
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+}
+
+/* Buttons */
+.btn-warning {
+    font-weight: bold;
+}

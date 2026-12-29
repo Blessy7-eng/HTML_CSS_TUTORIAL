@@ -1,4 +1,4 @@
-function printRightTriangle(n) {
+function printTriangle(n) {
   if (n <= 0) return;
 
   for (let i = 1; i <= n; i++) {

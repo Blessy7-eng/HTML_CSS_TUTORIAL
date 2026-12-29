@@ -5,7 +5,7 @@ function printHollowSquare(n) {
     return;
   }
 
-  const border = "* ".repeat(n);
+  const border = "*".repeat(n);
   const middle = "*" + " ".repeat(n - 2) + "*";
 
   console.log(border);

@@ -15,5 +15,4 @@ function printPascalsTriangle(n) {
   }
 }
 
-// Example: n = 5
 printPascalsTriangle(5);
